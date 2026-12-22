@@ -86,8 +86,7 @@ class StringFilterAndTest {
                     shortestPrefix,
                     longestPrefix,
                     conflictingPrefixes,
-                    prefixes
-            );
+                    prefixes);
             assertThat(contradictionLogMessage, equalTo(expectedLogMessage));
         }
     }

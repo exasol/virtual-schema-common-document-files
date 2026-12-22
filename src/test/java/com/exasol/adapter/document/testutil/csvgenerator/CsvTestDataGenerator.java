@@ -197,25 +197,25 @@ public class CsvTestDataGenerator {
         private ColumnGenerator createColumnWithCyclingType(final int col) {
             final int dataType = col % DATA_TYPE_COUNT;
             switch (dataType) {
-            case 0:
-                return new ColumnGenerator(col, "str", ToVarcharMapping.builder().varcharColumnSize(this.stringLength),
-                        this.randomFactory.createRandomString(this.stringLength));
-            case 1:
-                return new ColumnGenerator(col, "bool", ToBoolMapping.builder(),
-                        this.randomFactory.createRandomBoolean());
-            case 2:
-                return new ColumnGenerator(col, "int", ToDecimalMapping.builder(),
-                        this.randomFactory.createRandomInteger());
-            case 3:
-                return new ColumnGenerator(col, "double", ToDoubleMapping.builder(),
-                        this.randomFactory.createRandomDouble());
-            case 4:
-                return new ColumnGenerator(col, "date", ToDateMapping.builder(), this.randomFactory.createRandomDate());
-            case 5:
-                return new ColumnGenerator(col, "timestamp", ToTimestampMapping.builder(),
-                        this.randomFactory.createRandomTimestamp());
-            default:
-                throw new IllegalStateException("Illegal data type " + dataType + " value for column " + col);
+                case 0:
+                    return new ColumnGenerator(col, "str", ToVarcharMapping.builder().varcharColumnSize(this.stringLength),
+                            this.randomFactory.createRandomString(this.stringLength));
+                case 1:
+                    return new ColumnGenerator(col, "bool", ToBoolMapping.builder(),
+                            this.randomFactory.createRandomBoolean());
+                case 2:
+                    return new ColumnGenerator(col, "int", ToDecimalMapping.builder(),
+                            this.randomFactory.createRandomInteger());
+                case 3:
+                    return new ColumnGenerator(col, "double", ToDoubleMapping.builder(),
+                            this.randomFactory.createRandomDouble());
+                case 4:
+                    return new ColumnGenerator(col, "date", ToDateMapping.builder(), this.randomFactory.createRandomDate());
+                case 5:
+                    return new ColumnGenerator(col, "timestamp", ToTimestampMapping.builder(),
+                            this.randomFactory.createRandomTimestamp());
+                default:
+                    throw new IllegalStateException("Illegal data type " + dataType + " value for column " + col);
             }
         }
     }

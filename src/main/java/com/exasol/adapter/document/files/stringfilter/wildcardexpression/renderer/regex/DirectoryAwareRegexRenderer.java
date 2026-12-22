@@ -6,7 +6,7 @@ import com.exasol.adapter.document.files.stringfilter.wildcardexpression.Wildcar
 
 /**
  * This class renders a {@link WildcardExpression} into a regular expression that applies the nonrecursive wildcards
- only for file / directory names, not for whole paths. It does so by excluding the directory separator for the matches.
+ * only for file / directory names, not for whole paths. It does so by excluding the directory separator for the matches.
  */
 public class DirectoryAwareRegexRenderer extends AbstractRegexRenderer {
 

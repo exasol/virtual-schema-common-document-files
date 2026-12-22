@@ -1,3 +1,4 @@
+<!-- Generated and maintained by https://github.com/exasol/project-keeper -->
 <!-- @formatter:off -->
 # Dependencies
 
@@ -40,30 +41,32 @@
 | [SonarQube Scanner for Maven][29]                       | [GNU LGPL 3][30]                               |
 | [Apache Maven Toolchains Plugin][31]                    | [Apache-2.0][7]                                |
 | [Apache Maven Compiler Plugin][32]                      | [Apache-2.0][7]                                |
-| [Apache Maven Enforcer Plugin][33]                      | [Apache-2.0][7]                                |
-| [Maven Flatten Plugin][34]                              | [Apache Software License][7]                   |
-| [org.sonatype.ossindex.maven:ossindex-maven-plugin][35] | [ASL2][36]                                     |
-| [Maven Surefire Plugin][37]                             | [Apache-2.0][7]                                |
-| [Versions Maven Plugin][38]                             | [Apache License, Version 2.0][7]               |
-| [duplicate-finder-maven-plugin Maven Mojo][39]          | [Apache License 2.0][40]                       |
-| [Apache Maven Artifact Plugin][41]                      | [Apache-2.0][7]                                |
-| [Apache Maven Deploy Plugin][42]                        | [Apache-2.0][7]                                |
-| [Apache Maven Source Plugin][43]                        | [Apache-2.0][7]                                |
-| [Apache Maven Javadoc Plugin][44]                       | [Apache-2.0][7]                                |
-| [spdx-maven-plugin Maven Plugin][45]                    | [The Apache Software License, Version 2.0][36] |
-| [Build Helper Maven Plugin][46]                         | [The MIT License][47]                          |
-| [Apache Maven GPG Plugin][48]                           | [Apache-2.0][7]                                |
-| [Central Publishing Maven Plugin][49]                   | [The Apache License, Version 2.0][7]           |
-| [Maven Failsafe Plugin][50]                             | [Apache-2.0][7]                                |
-| [JaCoCo :: Maven Plugin][51]                            | [EPL-2.0][52]                                  |
-| [error-code-crawler-maven-plugin][53]                   | [MIT License][54]                              |
-| [Git Commit Id Maven Plugin][55]                        | [GNU Lesser General Public License 3.0][56]    |
-| [Project Keeper Maven plugin][57]                       | [The MIT License][58]                          |
-| [Apache Maven JAR Plugin][59]                           | [Apache-2.0][7]                                |
-| [Apache Maven Clean Plugin][60]                         | [Apache-2.0][7]                                |
-| [Apache Maven Resources Plugin][61]                     | [Apache-2.0][7]                                |
-| [Apache Maven Install Plugin][62]                       | [Apache-2.0][7]                                |
-| [Apache Maven Site Plugin][63]                          | [Apache-2.0][7]                                |
+| [Spotless Maven Plugin][33]                             | [The Apache Software License, Version 2.0][7]  |
+| [Apache Maven Enforcer Plugin][34]                      | [Apache-2.0][7]                                |
+| [Maven Flatten Plugin][35]                              | [Apache Software License][7]                   |
+| [org.sonatype.ossindex.maven:ossindex-maven-plugin][36] | [ASL2][37]                                     |
+| [Maven Surefire Plugin][38]                             | [Apache-2.0][7]                                |
+| [Versions Maven Plugin][39]                             | [Apache License, Version 2.0][7]               |
+| [duplicate-finder-maven-plugin Maven Mojo][40]          | [Apache License 2.0][41]                       |
+| [Apache Maven Artifact Plugin][42]                      | [Apache-2.0][7]                                |
+| [Apache Maven Deploy Plugin][43]                        | [Apache-2.0][7]                                |
+| [Apache Maven Source Plugin][44]                        | [Apache-2.0][7]                                |
+| [Apache Maven Javadoc Plugin][45]                       | [Apache-2.0][7]                                |
+| [spdx-maven-plugin Maven Plugin][46]                    | [The Apache Software License, Version 2.0][37] |
+| [Build Helper Maven Plugin][47]                         | [The MIT License][48]                          |
+| [Apache Maven GPG Plugin][49]                           | [Apache-2.0][7]                                |
+| [Central Publishing Maven Plugin][50]                   | [The Apache License, Version 2.0][7]           |
+| [Apache Maven Dependency Plugin][51]                    | [Apache-2.0][7]                                |
+| [Maven Failsafe Plugin][52]                             | [Apache-2.0][7]                                |
+| [JaCoCo :: Maven Plugin][53]                            | [EPL-2.0][54]                                  |
+| [error-code-crawler-maven-plugin][55]                   | [MIT License][56]                              |
+| [Git Commit Id Maven Plugin][57]                        | [GNU Lesser General Public License 3.0][58]    |
+| [Project Keeper Maven plugin][59]                       | [The MIT License][60]                          |
+| [Apache Maven JAR Plugin][61]                           | [Apache-2.0][7]                                |
+| [Apache Maven Clean Plugin][62]                         | [Apache-2.0][7]                                |
+| [Apache Maven Resources Plugin][63]                     | [Apache-2.0][7]                                |
+| [Apache Maven Install Plugin][64]                       | [Apache-2.0][7]                                |
+| [Apache Maven Site Plugin][65]                          | [Apache-2.0][7]                                |
 
 [0]: https://github.com/exasol/virtual-schema-common-document/
 [1]: https://github.com/exasol/virtual-schema-common-document/blob/main/LICENSE
@@ -98,34 +101,36 @@
 [30]: http://www.gnu.org/licenses/lgpl.txt
 [31]: https://maven.apache.org/plugins/maven-toolchains-plugin/
 [32]: https://maven.apache.org/plugins/maven-compiler-plugin/
-[33]: https://maven.apache.org/enforcer/maven-enforcer-plugin/
-[34]: https://www.mojohaus.org/flatten-maven-plugin/
-[35]: https://sonatype.github.io/ossindex-maven/maven-plugin/
-[36]: http://www.apache.org/licenses/LICENSE-2.0.txt
-[37]: https://maven.apache.org/surefire/maven-surefire-plugin/
-[38]: https://www.mojohaus.org/versions/versions-maven-plugin/
-[39]: https://basepom.github.io/duplicate-finder-maven-plugin
-[40]: http://www.apache.org/licenses/LICENSE-2.0.html
-[41]: https://maven.apache.org/plugins/maven-artifact-plugin/
-[42]: https://maven.apache.org/plugins/maven-deploy-plugin/
-[43]: https://maven.apache.org/plugins/maven-source-plugin/
-[44]: https://maven.apache.org/plugins/maven-javadoc-plugin/
-[45]: https://github.com/spdx/spdx-maven-plugin
-[46]: https://www.mojohaus.org/build-helper-maven-plugin/
-[47]: https://spdx.org/licenses/MIT.txt
-[48]: https://maven.apache.org/plugins/maven-gpg-plugin/
-[49]: https://central.sonatype.org
-[50]: https://maven.apache.org/surefire/maven-failsafe-plugin/
-[51]: https://www.jacoco.org/jacoco/trunk/doc/maven.html
-[52]: https://www.eclipse.org/legal/epl-2.0/
-[53]: https://github.com/exasol/error-code-crawler-maven-plugin/
-[54]: https://github.com/exasol/error-code-crawler-maven-plugin/blob/main/LICENSE
-[55]: https://github.com/git-commit-id/git-commit-id-maven-plugin
-[56]: http://www.gnu.org/licenses/lgpl-3.0.txt
-[57]: https://github.com/exasol/project-keeper/
-[58]: https://github.com/exasol/project-keeper/blob/main/LICENSE
-[59]: https://maven.apache.org/plugins/maven-jar-plugin/
-[60]: https://maven.apache.org/plugins/maven-clean-plugin/
-[61]: https://maven.apache.org/plugins/maven-resources-plugin/
-[62]: https://maven.apache.org/plugins/maven-install-plugin/
-[63]: https://maven.apache.org/plugins/maven-site-plugin/
+[33]: https://github.com/diffplug/spotless
+[34]: https://maven.apache.org/enforcer/maven-enforcer-plugin/
+[35]: https://www.mojohaus.org/flatten-maven-plugin/
+[36]: https://sonatype.github.io/ossindex-maven/maven-plugin/
+[37]: http://www.apache.org/licenses/LICENSE-2.0.txt
+[38]: https://maven.apache.org/surefire/maven-surefire-plugin/
+[39]: https://www.mojohaus.org/versions/versions-maven-plugin/
+[40]: https://basepom.github.io/duplicate-finder-maven-plugin
+[41]: http://www.apache.org/licenses/LICENSE-2.0.html
+[42]: https://maven.apache.org/plugins/maven-artifact-plugin/
+[43]: https://maven.apache.org/plugins/maven-deploy-plugin/
+[44]: https://maven.apache.org/plugins/maven-source-plugin/
+[45]: https://maven.apache.org/plugins/maven-javadoc-plugin/
+[46]: https://github.com/spdx/spdx-maven-plugin
+[47]: https://www.mojohaus.org/build-helper-maven-plugin/
+[48]: https://spdx.org/licenses/MIT.txt
+[49]: https://maven.apache.org/plugins/maven-gpg-plugin/
+[50]: https://central.sonatype.org
+[51]: https://maven.apache.org/plugins/maven-dependency-plugin/
+[52]: https://maven.apache.org/surefire/maven-failsafe-plugin/
+[53]: https://www.jacoco.org/jacoco/trunk/doc/maven.html
+[54]: https://www.eclipse.org/legal/epl-2.0/
+[55]: https://github.com/exasol/error-code-crawler-maven-plugin/
+[56]: https://github.com/exasol/error-code-crawler-maven-plugin/blob/main/LICENSE
+[57]: https://github.com/git-commit-id/git-commit-id-maven-plugin
+[58]: http://www.gnu.org/licenses/lgpl-3.0.txt
+[59]: https://github.com/exasol/project-keeper/
+[60]: https://github.com/exasol/project-keeper/blob/main/LICENSE
+[61]: https://maven.apache.org/plugins/maven-jar-plugin/
+[62]: https://maven.apache.org/plugins/maven-clean-plugin/
+[63]: https://maven.apache.org/plugins/maven-resources-plugin/
+[64]: https://maven.apache.org/plugins/maven-install-plugin/
+[65]: https://maven.apache.org/plugins/maven-site-plugin/
