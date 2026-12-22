@@ -82,8 +82,7 @@ class FilesQueryPlannerTest {
                         equalTo(true)),
                 () -> assertThat(queryPlanner.getEmptyDocumentFetchersLogMessage(sourceString, remoteTableQuery),
                         equalTo(emptyDocumentFetchersLogMessage)),
-                () -> assertThat(queryPlan, instanceOf(EmptyQueryPlan.class))
-        );
+                () -> assertThat(queryPlan, instanceOf(EmptyQueryPlan.class)));
     }
 
     @Test
@@ -109,8 +108,7 @@ class FilesQueryPlannerTest {
                 () -> assertThat(splitSelection.getSourceFilter().hasContradiction(), equalTo(true)),
                 () -> assertThat(queryPlanner.getSourceFilterContradictionLogMessage(sourceString, remoteTableQuery),
                         equalTo(sourceFilterContradictionLogMessage)),
-                () -> assertThat(queryPlan, instanceOf(EmptyQueryPlan.class))
-        );
+                () -> assertThat(queryPlan, instanceOf(EmptyQueryPlan.class)));
     }
 
     private RemoteTableQuery getRemoteTableQuery(final String filePattern, final QueryPredicate selection) {

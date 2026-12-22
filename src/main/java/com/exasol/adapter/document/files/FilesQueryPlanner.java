@@ -37,12 +37,13 @@ public class FilesQueryPlanner implements QueryPlanner {
      * Creates a {@link QueryPlan} based on the given {@link RemoteTableQuery} and the maximum number
      * of parallel document fetchers to use.
      *
-     * <p>This method extracts the source string and splits the selection into source and post filters.
+     * <p>
+     * This method extracts the source string and splits the selection into source and post filters.
      * If a contradiction is detected in the source filter, an {@link EmptyQueryPlan} is returned.
      * If no document fetchers can be created, it also returns an {@link EmptyQueryPlan}.
      * Otherwise, a {@link FetchQueryPlan} is returned with the appropriate fetchers and post selection.
      *
-     * @param remoteTableQuery the query that specifies the remote table and selection criteria
+     * @param remoteTableQuery            the query that specifies the remote table and selection criteria
      * @param maxNumberOfParallelFetchers the maximum number of document fetchers to use concurrently
      * @return a {@link QueryPlan} representing how the query should be executed
      */
@@ -79,7 +80,7 @@ public class FilesQueryPlanner implements QueryPlanner {
      * Splits the selection in the given {@link RemoteTableQuery} into source and post filters
      * using the file pattern from the provided {@link SourceString}.
      *
-     * @param sourceString the source string containing the file pattern
+     * @param sourceString     the source string containing the file pattern
      * @param remoteTableQuery the query specifying the selection to split
      * @return a {@link FilesSelectionExtractor.Result} containing source and post selection filters
      */
@@ -91,7 +92,7 @@ public class FilesQueryPlanner implements QueryPlanner {
     /**
      * Generates a log message indicating a contradiction in the source filter for the given query.
      *
-     * @param sourceString the source string containing the file pattern
+     * @param sourceString     the source string containing the file pattern
      * @param remoteTableQuery the query whose selection caused the contradiction
      * @return a formatted log message describing the contradiction and the fallback behavior
      */
@@ -99,14 +100,13 @@ public class FilesQueryPlanner implements QueryPlanner {
         return String.format(
                 "Contradiction detected in source filter for file pattern '%s' with selection '%s'. Returning EmptyQueryPlan.",
                 sourceString.getFilePattern(),
-                remoteTableQuery.getSelection()
-        );
+                remoteTableQuery.getSelection());
     }
 
     /**
      * Generates a log message indicating that no document fetchers were created for the given query.
      *
-     * @param sourceString the source string containing the file pattern
+     * @param sourceString     the source string containing the file pattern
      * @param remoteTableQuery the query that did not result in any document fetchers
      * @return a formatted log message describing the lack of fetchers and the fallback behavior
      */
@@ -116,8 +116,7 @@ public class FilesQueryPlanner implements QueryPlanner {
                 sourceString.getFilePattern(),
                 sourceString.getFileType(),
                 remoteTableQuery.getSelection(),
-                remoteTableQuery
-        );
+                remoteTableQuery);
     }
 
     List<DocumentFetcher> getDocumentFetchers(final RemoteTableQuery remoteTableQuery,

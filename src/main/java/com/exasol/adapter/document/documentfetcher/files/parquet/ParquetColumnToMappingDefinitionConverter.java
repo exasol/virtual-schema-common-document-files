@@ -74,26 +74,26 @@ class ParquetColumnToMappingDefinitionConverter {
         private MappingDefinition buildMappingForPrimitiveType(final PrimitiveType primitiveType) {
             final PrimitiveType.PrimitiveTypeName primitiveTypeName = primitiveType.getPrimitiveTypeName();
             switch (primitiveTypeName) {
-            case INT32:
-                return buildToDecimalMapping(primitiveType, INT_32_DIGITS);
-            case INT64:
-                return buildToDecimalMapping(primitiveType, INT_64_DIGITS);
-            case INT96:
-                return ToTimestampMapping.builder().destinationName(buildColumnName(primitiveType)).build();
-            case BOOLEAN:
-                return ToBoolMapping.builder().destinationName(buildColumnName(primitiveType)).build();
-            case BINARY:
-                return ToVarcharMapping.builder().destinationName(buildColumnName(primitiveType))
-                        .varcharColumnSize(MAX_VARCHAR_COLUMN_SIZE).build();
-            case FIXED_LEN_BYTE_ARRAY:
-                return ToVarcharMapping.builder().destinationName(buildColumnName(primitiveType))
-                        .varcharColumnSize(primitiveType.getTypeLength()).build();
-            case FLOAT:
-            case DOUBLE:
-                return ToDoubleMapping.builder().destinationName(buildColumnName(primitiveType)).build();
-            default:
-                throw UnsupportedTypeExceptionBuilder.createUnsupportedTypeException(
-                        primitiveTypeName + "-primitive-type", buildColumnName(primitiveType));
+                case INT32:
+                    return buildToDecimalMapping(primitiveType, INT_32_DIGITS);
+                case INT64:
+                    return buildToDecimalMapping(primitiveType, INT_64_DIGITS);
+                case INT96:
+                    return ToTimestampMapping.builder().destinationName(buildColumnName(primitiveType)).build();
+                case BOOLEAN:
+                    return ToBoolMapping.builder().destinationName(buildColumnName(primitiveType)).build();
+                case BINARY:
+                    return ToVarcharMapping.builder().destinationName(buildColumnName(primitiveType))
+                            .varcharColumnSize(MAX_VARCHAR_COLUMN_SIZE).build();
+                case FIXED_LEN_BYTE_ARRAY:
+                    return ToVarcharMapping.builder().destinationName(buildColumnName(primitiveType))
+                            .varcharColumnSize(primitiveType.getTypeLength()).build();
+                case FLOAT:
+                case DOUBLE:
+                    return ToDoubleMapping.builder().destinationName(buildColumnName(primitiveType)).build();
+                default:
+                    throw UnsupportedTypeExceptionBuilder.createUnsupportedTypeException(
+                            primitiveTypeName + "-primitive-type", buildColumnName(primitiveType));
             }
         }
 

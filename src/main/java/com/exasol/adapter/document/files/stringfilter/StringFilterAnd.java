@@ -46,8 +46,8 @@ public class StringFilterAnd implements StringFilter {
      * <p>
      * A contradiction is present if:
      * <ul>
-     *   <li>Any operand individually contains a contradiction, or</li>
-     *   <li>The static prefixes of operands are inconsistent — i.e., not all start with the shortest prefix.</li>
+     * <li>Any operand individually contains a contradiction, or</li>
+     * <li>The static prefixes of operands are inconsistent — i.e., not all start with the shortest prefix.</li>
      * </ul>
      * Such contradictions indicate mutually exclusive conditions that will result in no matches.
      * <p>
@@ -97,9 +97,9 @@ public class StringFilterAnd implements StringFilter {
      * A contradiction occurs when not all prefixes in the given list start with the shortest common prefix,
      * which indicates that the filter conditions are mutually exclusive and will never yield results.
      *
-     * @param prefixes        list of all static prefixes from the filter operands
-     * @param shortestPrefix  shortest prefix found among the operands, expected to be a shared prefix
-     * @param longestPrefix   longest prefix found among the operands
+     * @param prefixes       list of all static prefixes from the filter operands
+     * @param shortestPrefix shortest prefix found among the operands, expected to be a shared prefix
+     * @param longestPrefix  longest prefix found among the operands
      * @return a formatted log message highlighting the contradiction, the current shortest prefix,
      *         the current longest prefix, and the conflicting prefixes
      */
@@ -115,8 +115,7 @@ public class StringFilterAnd implements StringFilter {
                 shortestPrefix,
                 longestPrefix,
                 conflictingPrefixes,
-                prefixes
-        );
+                prefixes);
     }
 
     /**

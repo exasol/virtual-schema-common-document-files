@@ -91,18 +91,18 @@ public class FilesDocumentFetcherFactory {
      * a link to the user guide from the {@link FileFinderFactory}, and any additional configuration
      * provided. This is helpful for debugging and understanding why no fetchers were initialized.
      *
-     * @param fileFinderFactory      factory providing access to user guide URL
-     * @param fileTypeSpecificDocumentFetcher      factory providing access to {@code supportsFileSplitting} flag
-     * @param numberOfSegments       number of segments that were attempted to be created
-     * @param filePattern            filter pattern used to identify source files
-     * @param additionalConfiguration additional configuration that may have influenced the behavior
+     * @param fileFinderFactory               factory providing access to user guide URL
+     * @param fileTypeSpecificDocumentFetcher factory providing access to {@code supportsFileSplitting} flag
+     * @param numberOfSegments                number of segments that were attempted to be created
+     * @param filePattern                     filter pattern used to identify source files
+     * @param additionalConfiguration         additional configuration that may have influenced the behavior
      * @return a formatted string suitable for logging, explaining why no fetchers were built
      */
     String getEmptyDocumentFetchersLogMessage(final FileFinderFactory fileFinderFactory,
-                                              final FileTypeSpecificDocumentFetcher fileTypeSpecificDocumentFetcher,
-                                              final int numberOfSegments,
-                                              final StringFilter filePattern,
-                                              final String additionalConfiguration) {
+            final FileTypeSpecificDocumentFetcher fileTypeSpecificDocumentFetcher,
+            final int numberOfSegments,
+            final StringFilter filePattern,
+            final String additionalConfiguration) {
         return String.format(
                 "No segment descriptions built: " +
                         "[Source filter (File pattern = '%s')], " +
@@ -117,8 +117,7 @@ public class FilesDocumentFetcherFactory {
                 numberOfSegments,
                 additionalConfiguration,
                 fileTypeSpecificDocumentFetcher.getClass().getName(),
-                fileTypeSpecificDocumentFetcher.supportsFileSplitting()
-        );
+                fileTypeSpecificDocumentFetcher.supportsFileSplitting());
     }
 
     private List<SegmentDescription> buildSegmentDescriptions(final FileFinderFactory fileFinderFactory,
@@ -142,10 +141,10 @@ public class FilesDocumentFetcherFactory {
     }
 
     List<SegmentDescription> buildExplicitSegmentation(final int numberOfSegments,
-                                                               final List<RemoteFile> files,
-                                                               final boolean fileSplittingIsSupported) {
-        logFine(logger,"Starting explicit segmentation for %d files with %d segments. File splitting supported: %b",
-                    files.size(), numberOfSegments, fileSplittingIsSupported);
+            final List<RemoteFile> files,
+            final boolean fileSplittingIsSupported) {
+        logFine(logger, "Starting explicit segmentation for %d files with %d segments. File splitting supported: %b",
+                files.size(), numberOfSegments, fileSplittingIsSupported);
 
         final int numberOfWorkers = limitWorkerCountByFileSize(numberOfSegments, files);
         final List<FileSegment> splitFiles = splitFilesIfRequired(numberOfWorkers, files, fileSplittingIsSupported);

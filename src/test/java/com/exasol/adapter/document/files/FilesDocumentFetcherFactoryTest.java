@@ -116,11 +116,11 @@ class FilesDocumentFetcherFactoryTest {
     }
 
     private List<DocumentFetcher> runGetEmptyDocumentFetchers(final FileFinderFactory fileFinderFactory,
-                                                              final FilesDocumentFetcherFactory filesDocumentFetcherFactory,
-                                                              final FileTypeSpecificDocumentFetcher fileTypeSpecificDocumentFetcher,
-                                                              final int maxNumberOfParallelFetchers,
-                                                              final String additionalConfiguration,
-                                                              final boolean supportsFileSplitting) {
+            final FilesDocumentFetcherFactory filesDocumentFetcherFactory,
+            final FileTypeSpecificDocumentFetcher fileTypeSpecificDocumentFetcher,
+            final int maxNumberOfParallelFetchers,
+            final String additionalConfiguration,
+            final boolean supportsFileSplitting) {
         final ConnectionPropertiesReader connectionInformation = mock(ConnectionPropertiesReader.class);
         when(fileTypeSpecificDocumentFetcher.supportsFileSplitting()).thenReturn(supportsFileSplitting);
         return filesDocumentFetcherFactory.buildDocumentFetcherForQuery(A_FILTER, maxNumberOfParallelFetchers, fileFinderFactory,

@@ -33,8 +33,7 @@ class FilesDocumentFetcherFactoryLoggingTest {
     void testBuildExplicitSegmentation_logsExpectedMessages() {
         List<RemoteFile> files = List.of(
                 new RemoteFile("file1", 10_000_000, null),
-                new RemoteFile("file2", 5_000_000, null)
-        );
+                new RemoteFile("file2", 5_000_000, null));
 
         factory.buildExplicitSegmentation(4, files, true);
 
